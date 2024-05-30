@@ -23,3 +23,64 @@ Once you are connected to board's access point you can point your browser at any
 If you configure a different SSID/Hostname in the device settings the name of the access point and the name you need to browse to will change accordingly.
 
 If you change the password and later forget it, you can turn the device on and hold the button for 6 seconds to perform a factory reset. This will return all settings to their defaults. Make sure you mount the board in your robot such that the button does not get pushed by accident!
+
+## Main Menu
+
+When you browse to http://m-link/ or equivalent you are presented with a menu.
+
+![M-Link Home Menu](./images/m-link-home.png)
+
+This presents you with various options outlined below.
+
+## Drive
+
+The drive screen is where you go to drive your robot.
+
+![M-Link Drive Screen with onscreen joystick and flipper](images/m-link-drive.png)
+
+By default the drive screen has a single dynamic joystick - it appears when you first touch the screen and drag. In this default setup the stick drives output channels 1 and 2 and is designed for a 2 wheel robot with a dual ESC that supports mixing (e.g. BBB Dual Antweight ESC).
+
+The menu button in the top right returns to the Main Menu.
+
+![M-Link Back Button](./images/m-link-back)
+
+## Layout Editor
+
+Use the Layout editor screen to customise your drive screen.
+
+![M-Link Layout Editor Screen Flipper Preset Loaded](images/m-link-layout.png)
+
+The layout editor has 3 panels. On a desktop browser they will be arranged as shown. On a mobile browser they will be stacked. Layout editing is doable on a phone, but using a laptop or desktop computer is much easier if you are making complex changes.
+
+The top left panel is a miniature version of the Drive screen. This can be used to test out the changes you are making while editing.
+
+The right hand panel (or middle panel on mobile) is where the controls on your drive screen are defined.
+
+The bottom left panel is a mixing matrix and its main use for most users is to reverse or scale individual channels. Find the 1 in the row or column of the channel you want to reverse and change it to -1 to reverse that channel. Enter a smaller number e.g. 0.5 or -0.25 to scale the output down. If there are multiple non-zero numbers in a row that output will be a mix of values taken from multiple controls on your drive screen.
+
+See [[Advanced Layout Editing]] for more information on the Layout Editor.
+
+For most users you can scroll the right hand panel to the bottom and choose from several prefixes setup for common robot designs.
+
+![List of M-Link Layout Presets](./images/m-link-presets.png)
+
+* **Default Settings** - Restore the default single Dynamic Joystick setup.
+* **Last Saved Settings** - Revert to the last saved setup undoing any unsaved changes.
+* **Preset: Simple** - Same as the default settings.
+* **Preset: Mixing** - Like simple, but with onboard mixing (e.g. if using separate ESCs).
+* **Preset: Two Stick** - Two static joysticks, one for left/right and one for forward/backwards, with a button in the middle for a servo on channel 3.
+* **Preset: Flipper** - Like Simple, but with a button to drive a servo for a flipper or lifter on channel 3.
+* **Preset: Slider** - Like Simple, but with a slider for controlling a servo on channel 3. The slider does not return to centre when released.
+
+After choosing a preset or changing any settings, press save to store the settings on your board so they will be available next time you turn it on.
+
+## Information
+
+Contains some basic information and a link to this wiki.
+
+## File Manager
+
+Allows uploading custom HTML or other files that the built in webserver will serve. This lets you perform more advanced customisation. See the [M-Link Lite GitHub](https://github.com/mooped/m-link-lite) for more information on this.
+
+The settings from the Layout Editor are also visible here as layout.json.
+
