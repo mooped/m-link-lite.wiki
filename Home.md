@@ -13,10 +13,11 @@ To connect, search for access points and look for one named m-link-XXXXXX where 
 On most mobile devices you will need to disable Mobile Data or they will determine that the M-Link access point does not provide access to the internet and refuse to use it.
 
 Once you are connected to board's access point you can point your browser at any of the following URLs:
+
 * http://m-link/ (simplest)
 * http://m-link.local/ (if the above doesn't work)
 * http://m-link-XXXXXX/ (if multiple M-Link devices are on the network).
-* http://192.168.4.1 (if access by hostname is not working - this seems to be an issue on current versions of Firefox)
+* http://192.168.4.1 (if access by hostname is not working - current mobile versions of Firefox seem to have issues with mDNS)
 * Potentially any URL (even simpler, if your device supports wildcard DNS properly)
 
 If you configure a different SSID/Hostname in the device settings the name of the access point and the name you need to browse to will change accordingly.
