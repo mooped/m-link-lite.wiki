@@ -74,9 +74,19 @@ For most users you can scroll the right hand panel to the bottom and choose from
 
 After choosing a preset or changing any settings, press save to store the settings on your board so they will be available next time you turn it on.
 
-## Information
+## Settings
 
-Contains some basic information and a link to this wiki.
+The setting screen lets you configure the WiFi settings for your board.
+
+![M-Link Lite Settings Screen](./images/m-link-settings.png)
+
+- **Bot Name** - defines the display name for your robot that shows up on the home screen.
+- **M-Link SSID/Hostname** - defines the WiFi SSID and Hostname for your robot. This changes the name of your robot's built in access point and also the URL you will need to point your browser at to access the robot. Change this to something memorable.
+- **M-Link Password** - defines the WiFi password for your robot. Be sure to change this and remember what you changed it to to avoid needing to perform a factory reset.
+- **Connect to SSID** - enter the SSID of your home WiFi Access Point here if you would like the robot to join your home WiFi network for easier access.
+- **Password** - enter the password if your home WiFi Access Point here so it can join your home WiFi.
+
+The **Update Settings** password saves any settings you have changed, but you will need to press **Reboot** or power the board off and on again for any WiFi related settings to take effect.
 
 ## File Manager
 
@@ -84,3 +94,6 @@ Allows uploading custom HTML or other files that the built in webserver will ser
 
 The settings from the Layout Editor are also visible here as layout.json.
 
+## Information
+
+Contains some basic information and a link to this wiki.
