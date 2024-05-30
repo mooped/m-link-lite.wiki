@@ -42,7 +42,7 @@ By default the drive screen has a single dynamic joystick - it appears when you 
 
 The menu button in the top right returns to the Main Menu.
 
-![M-Link Back Button](./images/m-link-back)
+![M-Link Back Button](./images/m-link-back.png)
 
 ## Layout Editor
 
